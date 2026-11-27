@@ -1,0 +1,505 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f1013;
+  color: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #181a1f;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2d35;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* ==========================================================================
+   NEUMORPHIC SOFT (LIGHT THEME) — OSZILLATION DESIGN SYSTEM
+   ========================================================================== */
+body.theme-light {
+  color-scheme: light;
+  background-color: #E0E5EC;
+  color: #2D3748;
+}
+
+body.theme-light ::-webkit-scrollbar-track {
+  background: #D5DBE4;
+}
+body.theme-light ::-webkit-scrollbar-thumb {
+  background: #B0BAC9;
+}
+body.theme-light ::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* 1. Base App & Header Surfaces */
+body.theme-light .bg-darkBg,
+body.theme-light .bg-\[\#0b0d11\],
+body.theme-light .bg-\[\#0c1017\],
+body.theme-light .bg-\[\#0d0f14\],
+body.theme-light .bg-\[\#0b0d12\] {
+  background-color: #E0E5EC !important;
+}
+
+body.theme-light header,
+body.theme-light .bg-\[\#14161a\] {
+  background-color: #E0E5EC !important;
+  border-color: rgba(163, 177, 198, 0.45) !important;
+}
+
+/* 2. Floating & Raised Cards (Outward Neumorphic Shadows) */
+body.theme-light .bg-darkSurface,
+body.theme-light .bg-\[\#121418\],
+body.theme-light .bg-\[\#16181d\],
+body.theme-light .bg-\[\#14161d\],
+body.theme-light .bg-\[\#181b24\],
+body.theme-light .bg-\[\#12141a\],
+body.theme-light .bg-\[\#12151a\],
+body.theme-light .bg-\[\#12151b\],
+body.theme-light .bg-\[\#151922\],
+body.theme-light .bg-\[\#13161e\],
+body.theme-light .bg-\[\#141822\],
+body.theme-light .bg-\[\#171c28\],
+body.theme-light .bg-\[\#161820\],
+body.theme-light .bg-\[\#141720\],
+body.theme-light .bg-\[\#13171e\],
+body.theme-light .bg-slate-900,
+body.theme-light .bg-slate-900\/98,
+body.theme-light .bg-slate-900\/95,
+body.theme-light .bg-slate-900\/90,
+body.theme-light .bg-slate-900\/80,
+body.theme-light .bg-slate-900\/60,
+body.theme-light .bg-slate-900\/50,
+body.theme-light .bg-slate-900\/40,
+body.theme-light .bg-slate-900\/30,
+body.theme-light .bg-slate-800,
+body.theme-light .bg-slate-800\/90,
+body.theme-light .bg-slate-800\/80,
+body.theme-light .bg-slate-800\/70,
+body.theme-light .bg-slate-800\/60,
+body.theme-light .bg-slate-800\/40 {
+  background-color: #E8ECF2 !important;
+  box-shadow: 4px 4px 10px rgba(163, 177, 198, 0.4), -4px -4px 10px rgba(255, 255, 255, 0.75) !important;
+}
+
+/* 3. Inset / Sunken Wells, Search Bars & Modals Scroll Areas */
+body.theme-light .bg-slate-950,
+body.theme-light .bg-slate-950\/90,
+body.theme-light .bg-slate-950\/80,
+body.theme-light .bg-slate-950\/70,
+body.theme-light .bg-slate-950\/60,
+body.theme-light .bg-slate-950\/40,
+body.theme-light .bg-\[\#0f1217\],
+body.theme-light .bg-\[\#0e1117\],
+body.theme-light .bg-\[\#1a1c22\],
+body.theme-light .bg-\[\#1a1c23\],
+body.theme-light .bg-\[\#1a1c26\],
+body.theme-light .bg-\[\#101216\],
+body.theme-light .bg-\[\#14161f\],
+body.theme-light .bg-\[\#1c1f2b\],
+body.theme-light .bg-\[\#0d1117\],
+body.theme-light .bg-\[\#161b22\],
+body.theme-light .bg-\[\#1f242c\],
+body.theme-light .bg-\[\#181d27\],
+body.theme-light .bg-\[\#181d28\],
+body.theme-light .bg-\[\#1b212e\] {
+  background-color: #DFE4EC !important;
+  box-shadow: inset 2px 2px 5px rgba(163, 177, 198, 0.35), inset -2px -2px 5px rgba(255, 255, 255, 0.65) !important;
+}
+
+/* 4. White Cards with Soft Shadow (Skill Cards, Memory Timeline Cards, Chat Messages, Reference Cards) */
+body.theme-light .bg-\[\#181a20\],
+body.theme-light .bg-\[\#171a21\],
+body.theme-light .bg-\[\#151922\].rounded-xl,
+body.theme-light .bg-\[\#151922\].rounded-2xl,
+body.theme-light .bg-\[\#121418\].rounded-xl,
+body.theme-light .group .bg-\[\#151922\],
+body.theme-light .bg-slate-800\/80.rounded-xl {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #1A202C !important;
+  box-shadow: 2px 2px 8px rgba(163, 177, 198, 0.35) !important;
+}
+
+/* Reference Track Modal Header, Navigation Tabs, Dropzone & Footer in Light Theme */
+body.theme-light .bg-\[\#14171f\] {
+  background-color: #F1F5F9 !important;
+  border-color: #E2E8F0 !important;
+}
+
+body.theme-light .bg-\[\#171a21\] {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+}
+
+body.theme-light .bg-\[\#171a21\].rounded-xl {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 2px 2px 8px rgba(163, 177, 198, 0.35) !important;
+}
+
+/* Plugin Vault Modal, Provider Settings & Skill Modal Footers and Surfaces */
+body.theme-light .bg-\[\#101218\],
+body.theme-light .bg-\[\#181b24\],
+body.theme-light .bg-\[\#161820\],
+body.theme-light .bg-\[\#12151a\],
+body.theme-light .bg-\[\#14161d\],
+body.theme-light .bg-\[\#13161e\] {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+}
+
+body.theme-light .bg-slate-700 {
+  background-color: #E2E8F0 !important;
+  color: #1A202C !important;
+  border-color: #CBD5E1 !important;
+}
+
+body.theme-light .border-dashed {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+}
+body.theme-light .border-dashed:hover {
+  background-color: #F8FAFC !important;
+  border-color: #94A3B8 !important;
+}
+
+/* Mini Metric & Target Boxes inside Cards (e.g. Skill Manager Targets & Memory Lineage & Reference Badges) */
+body.theme-light .bg-\[\#10131a\],
+body.theme-light .bg-\[\#0f1218\],
+body.theme-light .bg-slate-900\/60.rounded-lg,
+body.theme-light .bg-slate-900\/80.rounded-lg,
+body.theme-light .bg-slate-900\/90.rounded-lg {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+}
+
+/* 5. Inputs, Textareas & Selects: Crisp White with Dark Text */
+body.theme-light textarea,
+body.theme-light input[type="text"],
+body.theme-light input[type="password"],
+body.theme-light select {
+  background-color: #FFFFFF !important;
+  color: #1A202C !important;
+  border-color: #CBD5E1 !important;
+}
+body.theme-light textarea::placeholder,
+body.theme-light input::placeholder {
+  color: #64748B !important;
+  opacity: 1 !important;
+}
+body.theme-light select option {
+  background-color: #FFFFFF !important;
+  color: #1A202C !important;
+}
+
+/* 6. Spectrum Canvas Backdrops: Keep Canvas Dark for Vivid Neon Glows */
+body.theme-light canvas {
+  background-color: #101317 !important;
+}
+
+/* ==========================================================================
+   7. SOLID ACTION BUTTONS & ACTIVE PILLS: ALWAYS PURE WHITE TEXT
+   (Fixes "Schwarze Schrift auf blauem Hintergrund")
+   ========================================================================== */
+body.theme-light .bg-blue-600,
+body.theme-light .bg-blue-500,
+body.theme-light .bg-blue-700,
+body.theme-light .bg-indigo-600,
+body.theme-light .bg-indigo-500,
+body.theme-light .bg-emerald-600,
+body.theme-light .bg-purple-600,
+body.theme-light .bg-red-600,
+body.theme-light .bg-gradient-to-r {
+  color: #FFFFFF !important;
+}
+
+body.theme-light .bg-blue-600 *,
+body.theme-light .bg-blue-500 *,
+body.theme-light .bg-blue-700 *,
+body.theme-light .bg-indigo-600 *,
+body.theme-light .bg-indigo-500 *,
+body.theme-light .bg-emerald-600 *,
+body.theme-light .bg-purple-600 *,
+body.theme-light .bg-red-600 *,
+body.theme-light .bg-gradient-to-r * {
+  color: #FFFFFF !important;
+}
+
+/* Any button with a solid colored background MUST have white text and icons */
+body.theme-light button:is(.bg-blue-600, .bg-blue-500, .bg-blue-700, .bg-indigo-600, .bg-emerald-600, .bg-purple-600, .bg-red-600, .bg-gradient-to-r),
+body.theme-light button:is(.bg-blue-600, .bg-blue-500, .bg-blue-700, .bg-indigo-600, .bg-emerald-600, .bg-purple-600, .bg-red-600, .bg-gradient-to-r) * {
+  color: #FFFFFF !important;
+}
+
+/* 8. Headings & High-Contrast General Text */
+body.theme-light h1,
+body.theme-light h2,
+body.theme-light h3,
+body.theme-light h4,
+body.theme-light h5,
+body.theme-light h6 {
+  color: #1A202C !important;
+}
+
+body.theme-light .text-slate-100,
+body.theme-light .text-slate-200 {
+  color: #1A202C;
+}
+
+/* Only make text-white dark when NOT on an action button or gradient */
+body.theme-light :not(.bg-blue-600):not(.bg-blue-500):not(.bg-indigo-600):not(.bg-indigo-500):not(.bg-emerald-600):not(.bg-purple-600):not(.bg-red-600):not([class*="bg-blue-600"]):not([class*="bg-indigo-600"]):not([class*="bg-purple-600"]):not([class*="bg-gradient-"]):not([class*="from-cyan-"]):not([class*="from-blue-"]):not([class*="to-blue-"]) > .text-white {
+  color: #1A202C;
+}
+
+body.theme-light .text-slate-300,
+body.theme-light .text-slate-400 {
+  color: #334155 !important;
+}
+
+body.theme-light .text-slate-500 {
+  color: #64748B !important;
+}
+
+body.theme-light .text-slate-600 {
+  color: #94A3B8 !important;
+}
+
+/* ==========================================================================
+   9. HIGH-CONTRAST ACCENT PILLS & BADGES (Attribute Selectors)
+   ========================================================================== */
+
+/* AMBER / YELLOW — Deep warm bronze/amber (#92400E) */
+body.theme-light [class*="text-amber-"],
+body.theme-light [class*="text-yellow-"] {
+  color: #92400E !important;
+}
+body.theme-light [class*="bg-amber-950"],
+body.theme-light [class*="bg-amber-900"],
+body.theme-light [class*="bg-amber-500/"] {
+  background-color: #FEF3C7 !important;
+  border-color: #FCD34D !important;
+  color: #92400E !important;
+}
+
+/* EMERALD / GREEN — Rich studio forest green (#065F46) */
+body.theme-light [class*="text-emerald-"],
+body.theme-light [class*="text-green-"] {
+  color: #065F46 !important;
+}
+body.theme-light [class*="bg-emerald-950"],
+body.theme-light [class*="bg-emerald-900"],
+body.theme-light [class*="bg-emerald-500/"] {
+  background-color: #D1FAE5 !important;
+  border-color: #6EE7B7 !important;
+  color: #065F46 !important;
+}
+
+/* CYAN / TEAL — Deep ocean cyan (#0E7490) */
+body.theme-light [class*="text-cyan-"],
+body.theme-light [class*="text-teal-"] {
+  color: #0E7490 !important;
+}
+body.theme-light [class*="bg-cyan-950"],
+body.theme-light [class*="bg-cyan-900"],
+body.theme-light [class*="bg-cyan-500/"] {
+  background-color: #CFFAFE !important;
+  border-color: #67E8F9 !important;
+  color: #0E7490 !important;
+}
+
+/* SKY BLUE (#0369A1) */
+body.theme-light [class*="text-sky-"] {
+  color: #0369A1 !important;
+}
+body.theme-light [class*="bg-sky-950"],
+body.theme-light [class*="bg-sky-900"],
+body.theme-light [class*="bg-sky-500/"] {
+  background-color: #E0F2FE !important;
+  border-color: #7DD3FC !important;
+  color: #0369A1 !important;
+}
+
+/* BLUE (#1D4ED8) */
+body.theme-light [class*="text-blue-300"],
+body.theme-light [class*="text-blue-400"] {
+  color: #1D4ED8 !important;
+}
+body.theme-light [class*="bg-blue-950"],
+body.theme-light [class*="bg-blue-900"],
+body.theme-light [class*="bg-blue-500/"] {
+  background-color: #DBEAFE !important;
+  border-color: #93C5FD !important;
+  color: #1D4ED8 !important;
+}
+
+/* PURPLE (#6B21A8) */
+body.theme-light [class*="text-purple-300"],
+body.theme-light [class*="text-purple-400"] {
+  color: #6B21A8 !important;
+}
+body.theme-light [class*="bg-purple-950"],
+body.theme-light [class*="bg-purple-900"],
+body.theme-light [class*="bg-purple-500/"] {
+  background-color: #F3E8FF !important;
+  border-color: #D8B4FE !important;
+  color: #6B21A8 !important;
+}
+
+/* INDIGO (#3730A3) */
+body.theme-light [class*="text-indigo-300"],
+body.theme-light [class*="text-indigo-400"] {
+  color: #3730A3 !important;
+}
+body.theme-light [class*="bg-indigo-950"],
+body.theme-light [class*="bg-indigo-900"],
+body.theme-light [class*="bg-indigo-500/"] {
+  background-color: #EEF2FF !important;
+  border-color: #C7D2FE !important;
+  color: #3730A3 !important;
+}
+
+/* ROSE (#9F1239) */
+body.theme-light [class*="text-rose-"] {
+  color: #9F1239 !important;
+}
+body.theme-light [class*="bg-rose-950"],
+body.theme-light [class*="bg-rose-900"],
+body.theme-light [class*="bg-rose-500/"] {
+  background-color: #FFE4E6 !important;
+  border-color: #FDA4AF !important;
+  color: #9F1239 !important;
+}
+
+/* RED (#991B1B) */
+body.theme-light [class*="text-red-300"],
+body.theme-light [class*="text-red-400"] {
+  color: #991B1B !important;
+}
+body.theme-light [class*="bg-red-950"],
+body.theme-light [class*="bg-red-900"],
+body.theme-light [class*="bg-red-500/"] {
+  background-color: #FEE2E2 !important;
+  border-color: #FCA5A5 !important;
+  color: #991B1B !important;
+}
+
+/* 10. Borders & Outlines */
+body.theme-light .border-darkBorder,
+body.theme-light [class*="border-darkBorder/"],
+body.theme-light .border-slate-800,
+body.theme-light [class*="border-slate-800/"],
+body.theme-light .border-slate-700,
+body.theme-light [class*="border-slate-700/"],
+body.theme-light .border-slate-600 {
+  border-color: rgba(163, 177, 198, 0.45) !important;
+}
+
+/* 11. Markdown & Inline Code Chips */
+body.theme-light code {
+  background-color: #DFE4EC !important;
+  color: #0E7490 !important;
+  border-color: #CBD5E1 !important;
+}
+
+body.theme-light pre {
+  background-color: #DFE4EC !important;
+  border-color: #CBD5E1 !important;
+}
+
+/* 12. Hover States */
+body.theme-light .hover\:bg-slate-800:hover,
+body.theme-light [class*="hover:bg-slate-800"]:hover,
+body.theme-light .hover\:bg-slate-700:hover,
+body.theme-light [class*="hover:bg-slate-700"]:hover {
+  background-color: #D5DBE4 !important;
+}
+
+/* ==========================================================================
+   13. DROPDOWN & FLOATING POPOVER OVERLAYS IN LIGHT THEME
+   (Fixes dark background and unreadable items in dropdowns & context menus)
+   ========================================================================== */
+body.theme-light .absolute.z-50,
+body.theme-light [class*="z-50"].absolute,
+body.theme-light [class*="shadow-2xl"].absolute,
+body.theme-light .bg-\[\#161b22\].absolute,
+body.theme-light .bg-\[\#16181d\].absolute,
+body.theme-light .bg-slate-900\/98.absolute,
+body.theme-light .bg-slate-900\/95.absolute,
+body.theme-light .bg-slate-900.absolute {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08) !important;
+  color: #1A202C !important;
+}
+
+/* Dropdown list items, buttons, and row elements */
+body.theme-light .absolute.z-50 button,
+body.theme-light [class*="z-50"].absolute button,
+body.theme-light .absolute.z-50 a,
+body.theme-light [class*="z-50"].absolute a {
+  color: #1A202C !important;
+}
+
+/* Dropdown button hover states: soft slate-100 highlight, dark readable text */
+body.theme-light .absolute.z-50 button:hover,
+body.theme-light [class*="z-50"].absolute button:hover,
+body.theme-light .absolute.z-50 [class*="hover:bg-"]:hover,
+body.theme-light [class*="z-50"].absolute [class*="hover:bg-"]:hover,
+body.theme-light [class*="hover:bg-\[\#1f242c\]"]:hover,
+body.theme-light [class*="hover:bg-slate-800"]:hover {
+  background-color: #F1F5F9 !important;
+  color: #0F172A !important;
+}
+
+/* Secondary descriptions inside dropdown rows (e.g. "LUFS · Crest ...") */
+body.theme-light .absolute.z-50 .text-slate-500,
+body.theme-light [class*="z-50"].absolute .text-slate-500,
+body.theme-light .absolute.z-50 .text-slate-400,
+body.theme-light [class*="z-50"].absolute .text-slate-400 {
+  color: #64748B !important;
+}
+
+/* Dropdown dividers and search wells inside popovers */
+body.theme-light .absolute.z-50 .border-t,
+body.theme-light .absolute.z-50 .border-b,
+body.theme-light .absolute.z-50 [class*="divide-"],
+body.theme-light [class*="z-50"].absolute .border-t,
+body.theme-light [class*="z-50"].absolute .border-b,
+body.theme-light [class*="z-50"].absolute [class*="divide-"] {
+  border-color: #E2E8F0 !important;
+}
+
+body.theme-light .absolute.z-50 .bg-slate-950\/60,
+body.theme-light .absolute.z-50 .bg-slate-950\/80,
+body.theme-light .absolute.z-50 .bg-slate-900\/60,
+body.theme-light .absolute.z-50 .bg-slate-800\/60,
+body.theme-light [class*="z-50"].absolute .bg-slate-950\/60,
+body.theme-light [class*="z-50"].absolute .bg-slate-950\/80,
+body.theme-light [class*="z-50"].absolute .bg-slate-900\/60,
+body.theme-light [class*="z-50"].absolute .bg-slate-800\/60 {
+  background-color: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+}
+
+

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WizardofTryout/oszillation-mixing-buddy",
+  "description": "Local-first, hearing-protected AI Co-Producer MCP server for Logic Pro, Nuendo, and Cubase.",
+  "version": "0.9.5",
+  "repository": {
+    "url": "https://github.com/WizardofTryout/oszillation-mixing-buddy",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mixing-buddy/mcp-server",
+      "version": "0.9.5",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OMB_AUTHORITY_MODE",
+          "description": "Scoped authority mode: read_only, propose_only, or approved_audition (default).",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "OMB_AUDIT_LOG_PATH",
+          "description": "Optional custom path for the local append-only JSONL audit log (MPA/TPN TS-7.2).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

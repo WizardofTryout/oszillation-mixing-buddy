@@ -1,0 +1,26 @@
+{
+  "name": "@mixing-buddy/mcp-server",
+  "mcpName": "io.github.WizardofTryout/oszillation-mixing-buddy",
+  "version": "0.9.5",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@mixing-buddy/ai-engine": "workspace:*",
+    "@mixing-buddy/daw-adapters": "workspace:*",
+    "@mixing-buddy/shared-types": "workspace:*",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "ws": "^8.18.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "@types/ws": "^8.5.14",
+    "typescript": "^5.7.3"
+  }
+}
